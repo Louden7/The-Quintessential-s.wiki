@@ -1,3 +1,7 @@
+This page displays currently active sprint and the status of its issues (TO-DO, In Progress, Done).
+
+Archived Sprints are also under the active one to log previous issues resolved.
+
 # Active Sprint #2: 10//16 - 11/18/16
 * Issue 1
 * Issue 2
