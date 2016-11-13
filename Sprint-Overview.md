@@ -1,4 +1,4 @@
-# Active Sprint #2: 10//16 - 11/18/16#
+# Active Sprint #2: 10//16 - 11/18/16
 * Issue 1
 * Issue 2
 * Issue 3
