@@ -1,13 +1,13 @@
 Provided below is the contact info to every team member, as well as their position in the project.
 
 Dillon Louden:
-* Title: Scrum Leader
-* Cell-Number: 
+* Title: Scrum Master
+* Cell-Number: 304-481-0718
 * Email: djlouden@mix.wvu.edu
 
 Murtadha Al Jama:
 * Title: Product Owner
-* Cell-Number:
+* Cell-Number:304-212-1209
 * Email: maljama@mix.wvu.edu
 
 Jason Schafer:
@@ -17,10 +17,10 @@ Jason Schafer:
 
 Hari Yadagani:
 * Title: Developer
-* Cell-Number:
-* Email:
+* Cell-Number: 724-963-9414
+* Email: hcyadagani@mix.wvu.edu
 
 Adele Almaamry:
 * Title: Developer
-* Cell-Number:
+* Cell-Number: 304-777-7282
 * Email: asalmaamry@mix.wvu.edu
