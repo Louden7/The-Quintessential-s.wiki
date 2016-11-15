@@ -7,7 +7,7 @@ Dillon Louden:
 
 Murtadha Al Jama:
 * Title: Product Owner
-* Cell-Number:304-212-1209
+* Cell-Number: 304-212-1209
 * Email: maljama@mix.wvu.edu
 
 Jason Schafer:
