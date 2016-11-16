@@ -5,6 +5,8 @@ This is the internal documentation wiki to manage all important information, dat
 * [Sprint Backlog](Sprint Backlog)
 * [Scenarios](Scenarios)
 * [Diagrams](Diagrams)
+* [Team](Team)
+
 ***
 
 ##Project Description##
