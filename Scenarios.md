@@ -11,6 +11,7 @@ Primary Actor: Student
 Goal in Context: student is voting for a candidate using online election system
 
 Preconditions: 
+
 1. Student is sign in for online election and has not voted
 1. Online election period is open.
 1. Online election is created.
