@@ -1,6 +1,6 @@
 Contains the most up-to-date revision of the product backlog. Describes all features and functionality the final product must provide.
 
-1. Create/Edit Ballots 
+##Create/Edit Ballots##
    1. List of Candidates and offices they are running for.
    2. Add Candidate / Referendum
       1. Candidate
@@ -12,7 +12,7 @@ Contains the most up-to-date revision of the product backlog. Describes all feat
          3. Set Choices
    1. Set polling period.
       1. Period of Time that the students may cast a ballot.
-1. Students
+##Students##
    1. Display Elections
       1. Elections Currently Polling
       2. Upcoming Elections
@@ -28,11 +28,11 @@ Contains the most up-to-date revision of the product backlog. Describes all feat
          1. Candidate Name
          2. Vote Percentages
          3. Vote Count
-1. Candidates
+##Candidates##
    1. Campaign
       1. Completely Separate Web-Page that does not interfere with the polling area of the website for elections.
       2. Allows for a candidate to have a link to a bio of their policies before the student enters the page containing the ballot to cast their vote. 
-1. Administrative Functions
+##Administrative Functions##
    1. Create Demographic Charts
       1. Choose Demographic Type
          1. Race, Gender, Etc
@@ -57,7 +57,7 @@ Contains the most up-to-date revision of the product backlog. Describes all feat
       1. Checkmark to mark election in database as certified.
       2.  Allows Election Polls to open at designated time.
       3. If Not Certified, Polls will not open.
-1. Data Access
+##Data Access##
    1. Recount data after poll has ended
       1. Confirmation Page
       2. Recount will be performed against database listing of votes and results will be displayed
@@ -78,7 +78,7 @@ Contains the most up-to-date revision of the product backlog. Describes all feat
       1. File Explorer Prompt
          1. Uploads File To Server
          2. Data is parsed into database.
-1. Interfaces
+##Interfaces##
    1. User Authentication
       1. University Universal ID System
          1. Front-end Login Page
