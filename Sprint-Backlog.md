@@ -5,12 +5,16 @@ Sprint marked with an asterisk is the currently active sprint.
 * [*Sprint #2](#active-sprint-2-102216---111816)
 * [Sprint #1]()
 
-Archived Sprints are also under the active one to log previous issues resolved.
-
 # Active Sprint #2: 10/22/16 - 11/18/16
-* Issue 1
-* Issue 2
-* Issue 3
+* Login Page [DONE]
+* Administrative Page [IN-PROGRESS]
+ * Add Candidate / Referendum [DONE]
+ * Display Results after Poll Has Ended [DONE]
+ * Set Polling Periods [DONE]
+* Voters Page [IN-PROGRESS]
+* Polling Pages [IN-PROGRESS]
+ * Display with options to select [COMPLETE]
+
 
 # Archived Sprints #
 
