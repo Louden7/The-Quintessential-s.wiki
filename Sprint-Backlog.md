@@ -3,7 +3,7 @@ Sprint marked with an asterisk is the currently active sprint.
 
 ###Table of Contents###
 * [*Sprint #2](#active-sprint-2-102216---111816)
-* [Sprint #1]()
+* [Sprint #1](#sprint-1-92716---102116)
 
 # Active Sprint #2: 10/22/16 - 11/18/16
 * Login Page [DONE]
