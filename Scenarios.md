@@ -1,23 +1,25 @@
-1. Latest revisions and copies of different Scenario cases for the project are displayed here:
+Latest revisions and copies of different Scenario cases for the project are displayed here:
 
 ##Scenario - Cast A Ballot##
 
-Use Case: This allows a student currently to vote for a candidate 
+**Use Case:** This allows a student currently to vote for a candidate 
 
-Iteration: 2.0
+**Iteration:** 2.0
 
-Primary Actor: Student
+**Primary Actor:** Student
 
-Goal in Context: student is voting for a candidate using online election system
+**Goal in Context:** student is voting for a candidate using online election system
 
-Preconditions: 
+**Preconditions:** 
 
-1. Student is sign in for online election and has not voted
-1. Online election period is open.
-1. Online election is created.
+**1.** Student is sign in for online election and has not voted
+**1.** Online election period is open.
+**1.** Online election is created.
 
-Trigger: Student chooses a candidate for the university election.
-Scenario:
+**Trigger:** Student chooses a candidate for the university election.
+
+
+**Scenario:**
 (a)	Student login by using university ID.
 (b)	Ensure the candidates is registered in the system.
 (c)	Ensure the student has not already voted.
