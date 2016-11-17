@@ -21,38 +21,54 @@ Latest revisions and copies of different Scenario cases for the project are disp
 **Trigger:** Student chooses a candidate for the university election.
 
 **Scenario:**
-(a)	Student login by using university ID.
-(b)	Ensure the candidates is registered in the system.
-(c)	Ensure the student has not already voted.
-(d)	Ensure the election system is open and are polling.
-(e)	Store the completed ballot for processing.
-(f)	Display the result.
-(8)	Exceptions: 
-(a)	Invalid student ID. (b) Student not currently enrolled (c) Student already voted.
-(d)	Election period closed.
-(e)	Banned candidates.
-(9)	Priority: 
-(10)When Available: 
-(a)	1st Increment
-(11)Frequency of Use: 
-(a) Available all times during election period. 
-(12)Channel to Actor: (a) online system
-(13)Secondary Actor: 
-(a) OIT, Admission & Records
-(14)Channels to Secondary Actors: 
-(a) API supplied by A&R
-(15)Open Issues:
-(a) None
-(16)Acceptance Tests:
-(a) Valid attempt
-i)	Student is registered for classes, voting period is still open ii)	Expected output: submission message
-(b)	Invalid attempt
-i)	Student is registered for the classes, has already voted
-ii)	Expected output: Error Message
-(c) invalid attempt
-i)	Student not registered for the classes ii)	Expected output: error message
-(d) Invalid attempt
-i)	Student registered for class, voting period is closed ii)	Expected output: error message
-(e) Invalid attempt
-i)	Student is registered for classes, voting period is still open, entered invalid password to login to the system
-ii)	Expected output: error message
+
+1. Student login by using university ID.
+2. Ensure the candidates is registered in the system.
+3. Ensure the student has not already voted.
+4. Ensure the election system is open and are polling.
+5. Store the completed ballot for processing.
+6. Display the result.
+
+**Exceptions:** 
+
+1. Invalid student ID.
+2. Student not currently enrolled
+3. Student already voted.
+4. Election period closed.
+5. Banned candidates.
+
+**Priority:** Mandatory
+
+**When Available:** 1st Increment
+
+**Frequency of Use:** Available all times during election period. 
+
+**Channel to Actor:** online system
+
+**Secondary Actor**: OIT, Admission & Records
+
+**Channels to Secondary Actors:** API supplied by A&R
+
+**Open Issues:**
+
+N/A
+
+**Acceptance Tests:**
+1. Valid attempt
+	Student is registered for classes, 
+	voting period is still open 
+	Expected output: submission message
+2. Invalid attempt
+	Student is registered for the classes, has already voted
+	Expected output: Error Message
+3. invalid attempt
+	Student not registered for the classes 
+	Expected output: error message
+4. Invalid attempt
+	Student registered for class, voting period is closed
+	Expected output: error message
+5. Invalid attempt
+	Student is registered for classes
+	voting period is still open
+	entered invalid password to login to the system
+	Expected output: error message
