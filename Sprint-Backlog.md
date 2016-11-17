@@ -1,7 +1,8 @@
 This page displays currently active sprint and the status of its issues (TO-DO, In Progress, Done).
+Sprint marked with an asterisk is the currently active sprint.
 
 ###Table of Contents###
-* [Active Sprint #2](#)
+* [*Sprint #2](#active-sprint-2-102216---111816)
 * [Sprint #1]()
 
 Archived Sprints are also under the active one to log previous issues resolved.
@@ -14,4 +15,4 @@ Archived Sprints are also under the active one to log previous issues resolved.
 # Archived Sprints #
 
 ## Sprint #1: 9/27/16 - 10/21/16 #
-* Create Backlog
+* Create Backlog [DONE]
