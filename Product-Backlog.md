@@ -1,7 +1,7 @@
 Contains the most up-to-date revision of the product backlog. Describes all features and functionality the final product must provide.
 
 ###Table of Contents###
-* [Create/Edit Ballots](Product-Backlog#createedit-ballots)
+* [Create/Edit Ballots](#createedit-ballots)
 
 
 ##Create/Edit Ballots##
