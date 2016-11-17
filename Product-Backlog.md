@@ -12,6 +12,7 @@ Contains the most up-to-date revision of the product backlog. Describes all feat
          3. Set Choices
    1. Set polling period.
       1. Period of Time that the students may cast a ballot.
+
 ##Students##
    1. Display Elections
       1. Elections Currently Polling
@@ -28,10 +29,12 @@ Contains the most up-to-date revision of the product backlog. Describes all feat
          1. Candidate Name
          2. Vote Percentages
          3. Vote Count
+
 ##Candidates##
    1. Campaign
       1. Completely Separate Web-Page that does not interfere with the polling area of the website for elections.
       2. Allows for a candidate to have a link to a bio of their policies before the student enters the page containing the ballot to cast their vote. 
+
 ##Administrative Functions##
    1. Create Demographic Charts
       1. Choose Demographic Type
@@ -57,6 +60,7 @@ Contains the most up-to-date revision of the product backlog. Describes all feat
       1. Checkmark to mark election in database as certified.
       2.  Allows Election Polls to open at designated time.
       3. If Not Certified, Polls will not open.
+
 ##Data Access##
    1. Recount data after poll has ended
       1. Confirmation Page
@@ -78,6 +82,7 @@ Contains the most up-to-date revision of the product backlog. Describes all feat
       1. File Explorer Prompt
          1. Uploads File To Server
          2. Data is parsed into database.
+
 ##Interfaces##
    1. User Authentication
       1. University Universal ID System
