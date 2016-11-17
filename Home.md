@@ -1,6 +1,6 @@
 This is the internal documentation wiki to manage all important information, data, tips & tricks, setup information, that is pertinent to the development of the Morgantown University Online Election System.
 
-##Table of Contents##
+###Table of Contents###
 * [Home](Home)
 * [Product Backlog](Product Backlog)
 * [Sprint Backlog](Sprint Backlog)
