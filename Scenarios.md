@@ -1,6 +1,6 @@
 Latest revisions and copies of different Scenario cases for the project are displayed here:
 
-##Table of Contents##
+###Table of Contents###
 [Cast a Ballot](#cast-a-ballot)
 
 ##Cast A Ballot##
