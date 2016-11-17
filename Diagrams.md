@@ -11,7 +11,7 @@ This contains the most up to date copy of all product diagrams which help with r
 
 ##Context Diagram##
 
-##Use-Case Diagram##
+##Use Case Diagram##
 ![Use Case](http://lab230g3.net/quentessentials/images/diagrams/Use-Case.png)
 
 ##Sequence Diagrams##
