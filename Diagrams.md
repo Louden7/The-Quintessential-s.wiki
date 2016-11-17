@@ -10,7 +10,7 @@ This contains the most up to date copy of all product diagrams which help with r
 ![Class Diagram](http://lab230g3.net/quentessentials/images/diagrams/Class%20Diagram.png)
 
 ##Context Diagram##
-
+![Context](http://lab230g3.net/quentessentials/images/diagrams/Context.png)
 ##Use Case Diagram##
 ![Use Case](http://lab230g3.net/quentessentials/images/diagrams/Use-Case.png)
 
