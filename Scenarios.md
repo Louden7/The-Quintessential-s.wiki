@@ -54,20 +54,20 @@ N/A
 **Acceptance Tests:**
 
 1. Valid attempt
-	Student is registered for classes, 
-	voting period is still open 
-	Expected output: submission message
+ 1. Student is registered for classes, 
+ 2. voting period is still open 
+ 3. Expected output: submission message
 2. Invalid attempt
-	Student is registered for the classes, has already voted
-	Expected output: Error Message
+ 1. Student is registered for the classes, has already voted
+ 2. Expected output: Error Message
 3. invalid attempt
-	Student not registered for the classes 
-	Expected output: error message
+ 1. Student not registered for the classes 
+ 2. Expected output: error message
 4. Invalid attempt
-	Student registered for class, voting period is closed
-	Expected output: error message
+ 1. Student registered for class, voting period is closed
+ 2. Expected output: error message
 5. Invalid attempt
-	Student is registered for classes
-	voting period is still open
-	entered invalid password to login to the system
-	Expected output: error message
+ 1. Student is registered for classes
+ 2. voting period is still open
+ 3. entered invalid password to login to the system
+ 4. Expected output: error message
