@@ -52,6 +52,7 @@ Latest revisions and copies of different Scenario cases for the project are disp
 N/A
 
 **Acceptance Tests:**
+
 1. Valid attempt
 	Student is registered for classes, 
 	voting period is still open 
