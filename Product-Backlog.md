@@ -5,7 +5,9 @@ Contains the most up-to-date revision of the product backlog. Describes all feat
 * [Create/Edit Ballots](#createedit-ballots)
 * [Students](#students)
 * [Candidates](#candidates)
-* [Administrative Functions](administrative-functions)
+* [Administrative Functions](#administrative-functions)
+* [Data Access](#data-access)
+* [Interfaces](#interfaces)
 
 ##Create/Edit Ballots##
    1. List of Candidates and offices they are running for.
