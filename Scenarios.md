@@ -12,8 +12,8 @@ Goal in Context: student is voting for a candidate using online election system
 
 Preconditions: 
 1. Student is sign in for online election and has not voted
-2. Online election period is open.
-3. Online election is created.
+1. Online election period is open.
+1. Online election is created.
 
 Trigger: Student chooses a candidate for the university election.
 Scenario:
