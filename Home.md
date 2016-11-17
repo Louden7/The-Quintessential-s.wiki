@@ -15,3 +15,5 @@ Currently, they utilize a paper-based process where students have to physically 
 
 The Online Election System will be a web-based application. It will allow students who are legitimately registered for classes to vote via their web-browser from virtually any location that has internet access.
 
+The system will not only stream-line the voting process, but it will also provide an easy-to-use process to generate graphs and statistical data on the elections based on demographic data on the students.
+
