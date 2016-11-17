@@ -12,11 +12,9 @@ Latest revisions and copies of different Scenario cases for the project are disp
 
 **Preconditions:** 
 
-**1.** Student is sign in for online election and has not voted
-
-**2.** Online election period is open.
-
-**3.** Online election is created.
+1. Student is sign in for online election and has not voted
+2. Online election period is open.
+3. Online election is created.
 
 **Trigger:** Student chooses a candidate for the university election.
 
