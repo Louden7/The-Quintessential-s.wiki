@@ -5,7 +5,7 @@ Sprint marked with an asterisk is the currently active sprint.
 * [*Sprint #2](#active-sprint-2-102216---111716)
 * [Sprint #1](#sprint-1-92716---102116)
 
-# Active Sprint #2: 10/22/16 - 11/17/16
+##Active Sprint #2: 10/21/16 - 11/17/16##
 * Login Page [DONE]
 * Administrative Page [IN-PROGRESS]
  * Add Candidate / Referendum [DONE]
@@ -18,5 +18,5 @@ Sprint marked with an asterisk is the currently active sprint.
 
 # Archived Sprints #
 
-## Sprint #1: 9/27/16 - 10/21/16 #
+## Sprint #1: 9/27/16 - 10/20/16 ##
 * Create Backlog [DONE]
