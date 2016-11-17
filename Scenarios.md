@@ -1,6 +1,9 @@
 Latest revisions and copies of different Scenario cases for the project are displayed here:
 
-##Scenario - Cast A Ballot##
+##Table of Contents##
+[Cast a Ballot](#cast-a-ballot)
+
+##Cast A Ballot##
 
 **Use Case:** This allows a student currently to vote for a candidate 
 
