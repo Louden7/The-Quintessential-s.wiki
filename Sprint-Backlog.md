@@ -2,10 +2,10 @@ This page displays currently active sprint and the status of its issues (TO-DO, 
 Sprint marked with an asterisk is the currently active sprint.
 
 ###Table of Contents###
-* [*Sprint #2](#active-sprint-2-102216---111816)
+* [*Sprint #2](#active-sprint-2-102216---111716)
 * [Sprint #1](#sprint-1-92716---102116)
 
-# Active Sprint #2: 10/22/16 - 11/18/16
+# Active Sprint #2: 10/22/16 - 11/17/16
 * Login Page [DONE]
 * Administrative Page [IN-PROGRESS]
  * Add Candidate / Referendum [DONE]
